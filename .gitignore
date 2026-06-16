@@ -218,6 +218,7 @@ benchmarks/baselines/*/cache/
 # -----------------------------------------------------------------------------
 # Project-specific packaged resources to keep tracked
 # -----------------------------------------------------------------------------
+docs/_build/
 docs/.buildinfo
 docs/.doctrees/
 docs/.nojekyll
@@ -245,9 +246,3 @@ docs/usage.html
 *.tar.gz
 *.tgz
 *.whl
-
-# -----------------------------------------------------------------------------
-# Documentation build outputs
-# -----------------------------------------------------------------------------
-_build/
-docs/build/
