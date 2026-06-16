@@ -8,7 +8,7 @@ CellExLink is a biomedical text-mining package for cell-type named entity
 recognition, Cell Ontology normalization, and end-to-end cell-type extraction
 from biomedical text. 
 
-Software package documentation, including more details about installation and usage, is available at [CellExLink documentation](https://shahriyarilab.github.io/CellExLink/).
+Software package documentation, including more details about installation and usage, is available at [CellExLink documentation](https://almihan.github.io/CellExLink/).
 
 
 ## Features
